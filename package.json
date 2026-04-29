@@ -1,0 +1,7 @@
+{
+  "name": "my-service-relay",
+  "version": "1.0.0",
+  "description": "Simple edge service forwarder",
+  "private": true,
+  "license": "MIT"
+}

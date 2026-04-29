@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "my-service-relay",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/endpoint" }
+  ],
+  "trailingSlash": false
+}
